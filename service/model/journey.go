@@ -1,7 +1,7 @@
 package model
 
 type Journey struct {
-	Id         uint `json:"id"`
+	ID         uint `json:"id"`
 	Passengers uint `json:"passengers"`
 	AssignedTo *Car `json:"assignedTo"`
 }
